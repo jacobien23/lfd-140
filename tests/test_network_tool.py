@@ -10,7 +10,7 @@ class TestNetworkTool(unittest.TestCase):
         self.assertFalse(is_valid_ipv4("300.1.1.1"))
 
     def test_host_count_24(self):
-        self.assertEqual(usable_host_count(24), 250)
+        self.assertEqual(usable_host_count(24), 254)
 
     def test_invalid_prefix(self):
         with self.assertRaises(ValueError):
